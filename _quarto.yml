@@ -1,0 +1,11 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Airline On-Time Performance, March 2024"
+
+format: html
+
+execute:
+  echo: false

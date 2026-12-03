@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Airline On-Time Performance, March 2024",
+    "section": "",
+    "text": "This site summarizes 591,767 domestic flights reported by 15 carriers to the U.S. Department of Transportation for March 2024. The data was loaded into a MySQL database on AWS RDS and analyzed with SQL. Three findings stand out. Flight volume follows the weekly travel cycle. Extreme delays are rare but enormous. Cancellations are mostly a weather story."
+  },
+  {
+    "objectID": "index.html#traffic-follows-the-week",
+    "href": "index.html#traffic-follows-the-week",
+    "title": "Airline On-Time Performance, March 2024",
+    "section": "Traffic follows the week",
+    "text": "Traffic follows the week\nFriday and Sunday carried the most flights. Tuesday carried the fewest, about 26 percent fewer than Friday. Part of this gap comes from the calendar. March 2024 began on a Friday, so Fridays, Saturdays and Sundays each occurred five times while every other day occurred four times. Per occurrence, Thursday was the busiest day at about 20,000 flights, followed by Friday and Monday. Saturday was the quietest at about 17,400.\n\n\n\n\n\nTotal flights by day of week, ranked.\n\n\n\n\nThe three-day average of daily flights rose through the month, from 18,200 to 18,600 in the first week to 19,200 to 19,700 in the last week. The average peaks every week in windows ending on Friday.\n\n\n\n\n\nAverage daily flights over the current and previous two days."
+  },
+  {
+    "objectID": "index.html#delays-have-long-tails",
+    "href": "index.html#delays-have-long-tails",
+    "title": "Airline On-Time Performance, March 2024",
+    "section": "Delays have long tails",
+    "text": "Delays have long tails\nEvery airline had at least one flight leave nearly 14 hours or more behind schedule. American Airlines had the longest delay at 3,360 minutes, about 56 hours. That is more than twice the next carrier. These are single flights, not typical service, but they show how far one disruption can stretch.\n\n\n\n\n\nLongest departure delay by airline, in minutes.\n\n\n\n\nEarly departures tell the opposite story. Alaska Airlines left furthest ahead of schedule, followed by Frontier and SkyWest.\nThe airport with the highest average departure delay was Tri-State/Milton J. Ferguson Field in Ashland, West Virginia, at about 112 minutes. It handled only 18 flights all month. Several airlines’ worst airports follow the same pattern. SkyWest averaged about 330 minutes at Wilkes-Barre/Scranton on 2 flights. PSA averaged about 302 minutes at Sarasota on 4 flights. JetBlue averaged about 180 minutes at Hayden, Colorado. At small airports a few long delays dominate the average."
+  },
+  {
+    "objectID": "index.html#cancellations-are-mostly-weather",
+    "href": "index.html#cancellations-are-mostly-weather",
+    "title": "Airline On-Time Performance, March 2024",
+    "section": "Cancellations are mostly weather",
+    "text": "Cancellations are mostly weather\nAirlines cancelled 5,120 flights, under 1 percent of the total. Weather was the most frequent reason at 212 of the 262 airports with cancellations. Carrier problems led at 49 airports and the National Air System at 16. Some airports tie between reasons. Denver and Dallas/Fort Worth had the most weather cancellations, with 475 and 393. Carrier problems led at JFK, Boston, Newark, Seattle and most Hawaii and Alaska airports."
+  }
+]
