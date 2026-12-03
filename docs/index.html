@@ -114,51 +114,51 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>This site summarizes 591,767 domestic flights reported by 15 carriers to the U.S. Department of Transportation for March 2024. The data was loaded into a MySQL database on AWS RDS and analyzed with SQL. Three findings stand out. Flight volume follows the weekly travel cycle. Extreme delays are rare but enormous. Cancellations are mostly a weather story.</p>
-<section id="traffic-follows-the-week" class="level2">
-<h2 class="anchored" data-anchor-id="traffic-follows-the-week">Traffic follows the week</h2>
-<p>Friday and Sunday carried the most flights. Tuesday carried the fewest, about 26 percent fewer than Friday. Part of this gap comes from the calendar. March 2024 began on a Friday, so Fridays, Saturdays and Sundays each occurred five times while every other day occurred four times. Per occurrence, Thursday was the busiest day at about 20,000 flights, followed by Friday and Monday. Saturday was the quietest at about 17,400.</p>
-<div id="1b70e043" class="cell" data-execution_count="2">
+<p>This page looks at 591,767 U.S. flights from March 2024, flown by 15 airlines. The data comes from the Department of Transportation. I loaded it into a database and used SQL to answer a set of questions. Three things stand out. Flights follow a weekly pattern. A few delays were extremely long. Most cancellations were caused by weather.</p>
+<section id="busy-days-and-quiet-days" class="level2">
+<h2 class="anchored" data-anchor-id="busy-days-and-quiet-days">Busy days and quiet days</h2>
+<p>Friday and Sunday had the most flights. Tuesday had the fewest, about a quarter fewer than Friday. But the calendar plays a part. March 2024 started on a Friday, so it had five Fridays, Saturdays and Sundays and only four of every other day. On an average single day, Thursday was the busiest with about 20,000 flights. Saturday was the quietest with about 17,400.</p>
+<div id="9fcf9b14" class="cell" data-execution_count="2">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="index_files/figure-html/cell-3-output-1.png" width="618" height="300" class="figure-img"></p>
-<figcaption>Total flights by day of week, ranked.</figcaption>
+<figcaption>Total flights by day of week, busiest first.</figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>The three-day average of daily flights rose through the month, from 18,200 to 18,600 in the first week to 19,200 to 19,700 in the last week. The average peaks every week in windows ending on Friday.</p>
-<div id="9647b303" class="cell" data-execution_count="3">
+<p>The chart below smooths out daily ups and downs by averaging each day with the two days before it. The number of flights grew over the month, from about 18,400 a day in the first week to about 19,300 in the last week. Each week it peaked around Friday.</p>
+<div id="09cb8ced" class="cell" data-execution_count="3">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="index_files/figure-html/cell-4-output-1.png" width="610" height="307" class="figure-img"></p>
-<figcaption>Average daily flights over the current and previous two days.</figcaption>
+<figcaption>Average flights per day, using each day and the two days before it.</figcaption>
 </figure>
 </div>
 </div>
 </div>
 </section>
-<section id="delays-have-long-tails" class="level2">
-<h2 class="anchored" data-anchor-id="delays-have-long-tails">Delays have long tails</h2>
-<p>Every airline had at least one flight leave nearly 14 hours or more behind schedule. American Airlines had the longest delay at 3,360 minutes, about 56 hours. That is more than twice the next carrier. These are single flights, not typical service, but they show how far one disruption can stretch.</p>
-<div id="180ac644" class="cell" data-execution_count="4">
+<section id="some-delays-were-extreme" class="level2">
+<h2 class="anchored" data-anchor-id="some-delays-were-extreme">Some delays were extreme</h2>
+<p>Every airline had at least one flight that left about 14 hours late or more. American Airlines had the worst one, a flight that left 3,360 minutes late. That is about 56 hours, more than twice as long as any other airline’s worst delay. These are rare cases, not normal service.</p>
+<div id="e6f864f1" class="cell" data-execution_count="4">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="index_files/figure-html/cell-5-output-1.png" width="711" height="393" class="figure-img"></p>
-<figcaption>Longest departure delay by airline, in minutes.</figcaption>
+<figcaption>Longest departure delay for each airline, in minutes.</figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>Early departures tell the opposite story. Alaska Airlines left furthest ahead of schedule, followed by Frontier and SkyWest.</p>
-<p>The airport with the highest average departure delay was Tri-State/Milton J. Ferguson Field in Ashland, West Virginia, at about 112 minutes. It handled only 18 flights all month. Several airlines’ worst airports follow the same pattern. SkyWest averaged about 330 minutes at Wilkes-Barre/Scranton on 2 flights. PSA averaged about 302 minutes at Sarasota on 4 flights. JetBlue averaged about 180 minutes at Hayden, Colorado. At small airports a few long delays dominate the average.</p>
+<p>Some flights left early instead. Alaska Airlines had the flight that left earliest, followed by Frontier and SkyWest.</p>
+<p>The airport with the longest average delay was a small one in Ashland, West Virginia. Flights there left about 112 minutes late on average, but it only had 18 flights all month. Small airports show up often when looking for each airline’s worst airport. SkyWest averaged about 330 minutes late at Wilkes-Barre/Scranton, Pennsylvania, but flew only 2 flights from there. PSA averaged about 302 minutes late at Sarasota, Florida, on just 4 flights. When an airport has only a few flights, one or two long delays can make its average look very bad.</p>
 </section>
-<section id="cancellations-are-mostly-weather" class="level2">
-<h2 class="anchored" data-anchor-id="cancellations-are-mostly-weather">Cancellations are mostly weather</h2>
-<p>Airlines cancelled 5,120 flights, under 1 percent of the total. Weather was the most frequent reason at 212 of the 262 airports with cancellations. Carrier problems led at 49 airports and the National Air System at 16. Some airports tie between reasons. Denver and Dallas/Fort Worth had the most weather cancellations, with 475 and 393. Carrier problems led at JFK, Boston, Newark, Seattle and most Hawaii and Alaska airports.</p>
+<section id="most-cancellations-were-caused-by-weather" class="level2">
+<h2 class="anchored" data-anchor-id="most-cancellations-were-caused-by-weather">Most cancellations were caused by weather</h2>
+<p>Airlines cancelled 5,120 flights, less than 1 percent of all flights. At 212 of the 262 airports with cancellations, weather was the most common reason. Problems with the airline itself were the top reason at 49 airports, and problems with the national air traffic system at 16. Some airports had a tie. Denver had the most weather cancellations with 475, followed by Dallas/Fort Worth with 393. Airline problems were the top reason at large airports like JFK, Boston, Newark and Seattle, and at most airports in Hawaii and Alaska.</p>
 
 
 </section>
